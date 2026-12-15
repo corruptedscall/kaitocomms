@@ -18,18 +18,23 @@
   <tr>
     <td> <details> 
      <summary> $${\color{#8CDBFF}ㅤ  I ㅤ will ㅤ always ㅤ loveㅤ the ㅤ falseㅤ  imageㅤ  I ㅤ had ㅤ of ㅤ you. }$$ </summary>
+      <img width="500" align="center" alt="download" src="https://github.com/user-attachments/assets/6914f801-ed67-444c-ac15-38e1976b30bd" /> <br>
+      <br>
+      <div align="center">
      <details> 
-     <summary> $${\color{#1472ba}before ㅤ  you  ㅤ interact}$$ </summary>
-       <br>
-       you can <br>
-<sub> interact <br>
-friend request me on both platforms <br>
-dm me <br>
-c+h <br>
-pretty much anything <br>
-arguing unseriously <br> </sub>
+     <summary> $${\color{#B0E6FF}before ㅤ  you  ㅤ interact}$$ </summary>
+       <img width="200" alt="image" src="https://github.com/user-attachments/assets/9bf317cf-6a83-45af-a49d-e19215436627" /> <br>
+   ⑅ ㅤ you ㅤcan... <br>
+<p align="left" <sub>
+♡ ㅤinteract <br>
+͜♡ ㅤfriend request me on both platforms <br>
+͜♡ ㅤdm me <br>
+͜♡ ㅤc+h <br>
+͜♡ ㅤpretty much anything <br>
+͜♡ ㅤarguing unseriously <br> </sub> </p>
      </details>
-    </details> </td>
+    </details> 
+      </div>  </td>
   </tr>
 </table>
 </div>
