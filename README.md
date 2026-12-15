@@ -1,7 +1,7 @@
 <div align="center">
 <table>
   <tr>
-    <td> <p align="center"> <img width="20" alt="ukK7xIVlkW" src="https://github.com/user-attachments/assets/fce06cc5-5e12-464c-a8e3-a22a8e2e1eb3" /> $${\color{#8CDBFF}kaitoㅤㅤᵒʳㅤㅤclockwork}$$ <br>
+    <td> <p align="center"> <img width="20" alt="ukK7xIVlkW" src="https://github.com/user-attachments/assets/fce06cc5-5e12-464c-a8e3-a22a8e2e1eb3" />ㅤ $${\color{#8CDBFF}kaitoㅤㅤᵒʳㅤㅤclockwork}$$ <br>
       $${\color{#99DFFF}sxㅤ/ㅤsp594}$$ <br>
       $${\color{#B0E6FF}heㅤ.ㅤhimㅤonly}$$ <br>
       $${\color{#CCEFFF}myㅤloneliness, ㅤisㅤ killingㅤ meㅤ!}$$ <br> </p> </td>
