@@ -1,3 +1,6 @@
+<div align="center"> <img width="450" alt="image" src="https://github.com/user-attachments/assets/faee4743-b252-4e48-b996-b787134e72a3" /> </div>
+
+
 <div align="center">
 <table>
   <tr>
@@ -13,7 +16,20 @@
 <div align="center">
 <table>
   <tr>
-    <td> $${\color{#8CDBFF}ㅤ  I ㅤ will ㅤ always ㅤ loveㅤ the ㅤ falseㅤ  imageㅤ  I ㅤ had ㅤ of ㅤ you. }$$ </td>
+    <td> <details> 
+     <summary> $${\color{#8CDBFF}ㅤ  I ㅤ will ㅤ always ㅤ loveㅤ the ㅤ falseㅤ  imageㅤ  I ㅤ had ㅤ of ㅤ you. }$$ </summary>
+     <details> 
+     <summary> $${\color{#1472ba}before ㅤ  you  ㅤ interact}$$ </summary>
+       <br>
+       you can <br>
+<sub> interact <br>
+friend request me on both platforms <br>
+dm me <br>
+c+h <br>
+pretty much anything <br>
+arguing unseriously <br> </sub>
+     </details>
+    </details> </td>
   </tr>
 </table>
 </div>
