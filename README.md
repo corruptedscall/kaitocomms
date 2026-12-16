@@ -17,7 +17,8 @@
 <table>
   <tr>
     <td> <details> 
-     <summary> $${\color{#8CDBFF}ㅤᨳㅤ ノㅤ click ㅤme! }$$ </summary>
+     <summary> $${\color{#8CDBFF}ㅤᨳㅤ}$$ <img width="20" alt="tumblr_51db1e61c49ae7d87b5e4fdc3e2def6c_90ce2830_75" src="https://github.com/user-attachments/assets/2c9820e1-aa30-4cc8-a690-e880285dd083" /> $${\color{#8CDBFF}ㅤ ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱ㅤㅤ
+ㅤ click ㅤme! }$$ </summary>
       <img width="500" align="center" alt="download" src="https://github.com/user-attachments/assets/6914f801-ed67-444c-ac15-38e1976b30bd" /> <br>
       <br>
 <table>
@@ -73,8 +74,15 @@
     </td>
   </tr>
 </table>
+      <div align="center">
+      <a href=https://www.tiktok.com/@clockwcrkclover>tiktok</a> ㅤ <a href=https://rentry.co/clockworkdial>rentry</a> ㅤ <a href=https://colormytree.me/2026/01JFSM3XD0BCR5AY69DX44S3PY>color my tree</a>
+      </div>
       <br>
     </details>    </td>
   </tr>
 </table>
+</div>
+<br>
+<div align="center">
+<a href="https://hits.sh/github.com/clockworkclover/"><img alt="Hits" src="https://hits.sh/github.com/clockworkclover.svg?view=today-total&label=%E1%B2%98%20%E1%B0%8D%20%DD%83%20%E0%BB%92%EA%92%B1&color=469ab5&labelColor=2f394b"/></a>
 </div>
