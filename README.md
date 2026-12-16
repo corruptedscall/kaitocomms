@@ -17,24 +17,40 @@
 <table>
   <tr>
     <td> <details> 
-     <summary> $${\color{#8CDBFF}ㅤ  I ㅤ will ㅤ always ㅤ loveㅤ the ㅤ falseㅤ  imageㅤ  I ㅤ had ㅤ of ㅤ you. }$$ </summary>
+     <summary> $${\color{#8CDBFF}ㅤᨳㅤ ノㅤ click ㅤme! }$$ </summary>
       <img width="500" align="center" alt="download" src="https://github.com/user-attachments/assets/6914f801-ed67-444c-ac15-38e1976b30bd" /> <br>
       <br>
-      <div align="center">
      <details> 
-     <summary> $${\color{#B0E6FF}before ㅤ  you  ㅤ interact}$$ </summary>
+     <summary> $${\color{#B0E6FF} ㅤ ᨳㅤ ❤︎ ㅤbefore ㅤ  you  ㅤ interact}$$ </summary>
        <img width="200" alt="image" src="https://github.com/user-attachments/assets/9bf317cf-6a83-45af-a49d-e19215436627" /> <br>
-   ⑅ ㅤ you ㅤcan... <br>
-<sub> <p align="left">
+    $${\color{#B0E6FF} ㅤ   you  ㅤ can... }$$  <br>
+<sub> 
 ♡ interact <br>
 ♡ friend request me on both platforms <br>
 ♡ dm me <br>
 ♡ c+h <br>
 ♡ pretty much anything <br>
-♡ arguing unseriously <br> </sub> </p>
+♡ arguing unseriously <br> 
+<br>
+  ask if <br>
+you want to know any personal details about me <br>
+you want to talk about something sensitive <br>
+you want to vent / rant
+  do not <br>
+ragebait too much in a stressful environment <br>
+rub something in my face especially when I am stressed <br>
+discriminate <br>
+degrade me <br>
+die or kys jokes when i barely know you <br>
+calling or making me feel me weak, pathetic, incompetent, useless or helpless and disrupting my personal autonomy <br>
+NSFW jokes regardless of whether they're jokes or not <br>
+  <br>
+  Info: I will match your level of talkativeness so if you're quiet then I'm quiet. <br>
+-I have essential tremors and you can see this because I make typos more often, this doesn't harm my daily life but it does affect it though. <br>
+-always iwc!  <br>
+</sub>
      </details>
-    </details> 
-      </div>  </td>
+    </details>   </td>
   </tr>
 </table>
 </div>
