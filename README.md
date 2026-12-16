@@ -25,13 +25,13 @@
      <summary> $${\color{#B0E6FF}before ㅤ  you  ㅤ interact}$$ </summary>
        <img width="200" alt="image" src="https://github.com/user-attachments/assets/9bf317cf-6a83-45af-a49d-e19215436627" /> <br>
    ⑅ ㅤ you ㅤcan... <br>
-<p align="left" <sub>
-♡ ㅤinteract <br>
-͜♡ ㅤfriend request me on both platforms <br>
-͜♡ ㅤdm me <br>
-͜♡ ㅤc+h <br>
-͜♡ ㅤpretty much anything <br>
-͜♡ ㅤarguing unseriously <br> </sub> </p>
+<sub> <p align="left">
+♡ interact <br>
+♡ friend request me on both platforms <br>
+♡ dm me <br>
+♡ c+h <br>
+♡ pretty much anything <br>
+♡ arguing unseriously <br> </sub> </p>
      </details>
     </details> 
       </div>  </td>
