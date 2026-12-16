@@ -68,6 +68,7 @@
      <summary> $${\color{#B0E6FF} ㅤ ᨳㅤ ❤︎ ㅤalliances}$$ </summary>
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/9bf317cf-6a83-45af-a49d-e19215436627" /> <br>
         <sub> <a href=https://github.com/pt-friendships/>❤︎</a> rob11xians, ㅤ  wlst gc, ㅤ  casinolings </sub>
+        <br>
       </details>
     </td>
   </tr>
